@@ -88,7 +88,7 @@ section {
 }
 
 .animate-on-scroll {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(30px);
     transition: opacity 0.8s ease, transform 0.8s ease;
 }
