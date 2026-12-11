@@ -16,15 +16,15 @@ body.dark-theme .works {
     position: absolute;
     top: -50%; left: -50%;
     width: 200%; height: 200%;
-    background: radial-gradient(circle at 30% 30%, rgba(0,163,54,0.08) 0%, transparent 50%),
-                radial-gradient(circle at 70% 70%, rgba(0,163,54,0.08) 0%, transparent 50%);
+    background: radial-gradient(circle at 30% 30%, rgba(212,64,26,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 70% 70%, rgba(212,64,26,0.12) 0%, transparent 50%);
     animation: rotateBackground 30s linear infinite;
     z-index: 0;
 }
 
 body.dark-theme .works::before {
-    background: radial-gradient(circle at 30% 30%, rgba(0,212,76,0.1) 0%, transparent 50%),
-                radial-gradient(circle at 70% 70%, rgba(0,212,76,0.1) 0%, transparent 50%);
+    background: radial-gradient(circle at 30% 30%, rgba(255,107,43,0.12) 0%, transparent 50%),
+                radial-gradient(circle at 70% 70%, rgba(255,107,43,0.12) 0%, transparent 50%);
 }
 
 @keyframes rotateBackground {
@@ -64,7 +64,7 @@ body.dark-theme .works::before {
 
 .work-item:hover {
     transform: translateY(-10px);
-    box-shadow: 0 20px 40px rgba(0, 163, 54, 0.4);
+    box-shadow: 0 20px 40px rgba(212, 64, 26, 0.4);
 }
 
 .work-icon {
@@ -76,7 +76,7 @@ body.dark-theme .works::before {
 
 .work-item:hover .work-icon {
     transform: scale(1.3) rotate(360deg);
-    color: #00d44c;
+    color: #ff8c42;
 }
 
 .work-item h3 {
