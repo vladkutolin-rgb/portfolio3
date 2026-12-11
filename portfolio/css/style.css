@@ -10,7 +10,9 @@
 }
 
 :root {
-    --primary-color: #00a336;
+    --primary-color: #c9283e;        /* основной малиново-красный */
+    --primary-dark: #a81f33;         /* тёмный для hover */
+    --primary-light: #ff5c73;        /* яркий акцент для свечений */
     --secondary-color: #000;
     --light-color: #f8f9fa;
     --dark-color: #333;
@@ -24,7 +26,9 @@
 }
 
 body.dark-theme {
-    --primary-color: #00d44c;
+    --primary-color: #e63950;        /* алый для тёмной темы */
+    --primary-dark: #c9283e;
+    --primary-light: #ff8095;
     --secondary-color: #f0f0f0;
     --light-color: #1a1a1a;
     --dark-color: #ddd;
