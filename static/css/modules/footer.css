@@ -60,7 +60,7 @@ body.dark-theme .social-icons a { background-color: rgba(255,255,255,0.08); colo
     background-color: var(--primary-color) !important; 
     color: white !important; 
     transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(0, 163, 54, 0.3);
+    box-shadow: 0 5px 15px rgba(212, 64, 26, 0.3);
 }
 body.dark-theme .social-icons a:hover { color: white !important; }
 
@@ -82,4 +82,4 @@ body.dark-theme .copyright { color: #777 !important; border-top-color: rgba(255,
     transition: all 0.3s ease;
 }
 .scroll-to-top.visible { opacity: 1; visibility: visible; }
-.scroll-to-top:hover { background-color: #008a2d; transform: translateY(-3px); }
+.scroll-to-top:hover { background-color: #a82e10; transform: translateY(-3px); }

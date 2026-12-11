@@ -43,11 +43,11 @@ function initParticles() {
             if (p.x > canvas.width + 20) p.x = -20;
             if (p.y < -20) p.y = canvas.height + 20;
             if (p.y > canvas.height + 20) p.y = -20;
-            ctx.fillStyle = `rgba(0, 163, 54, ${p.opacity})`;
+            ctx.fillStyle = `rgba(255, 107, 43, ${p.opacity})`;
             ctx.font = `${p.size}px 'Courier New', monospace`;
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
-            ctx.fillText(p.digit, p.x, p.y);
+            ctx.fillText(p.digit, x, p.y);
         });
         requestAnimationFrame(draw);
     }

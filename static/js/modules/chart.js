@@ -28,7 +28,7 @@ function drawSkillsChart() {
     const items = Object.entries(catData);
     if (items.length === 0) return;
 
-    const colors = ['#00a336', '#00d44c', '#4dabf7', '#ffd700', '#ff6b6b', '#a29bfe', '#fd79a8', '#00cec9'];
+    const colors = ['#d4401a', '#ff6b2b', '#ff8c42', '#ffb347', '#a82e10', '#ffd700', '#e85d04', '#dc2f02'];
     const total = items.reduce((s, [, v]) => s + v, 0);
     let angle = -Math.PI / 2;
     let legend = '';

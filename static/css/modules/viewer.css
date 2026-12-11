@@ -34,7 +34,7 @@
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    background: rgba(0, 163, 54, 0.8);
+    background: rgba(212, 64, 26, 0.8);
     color: white;
     border: none;
     font-size: 22px;
@@ -49,8 +49,8 @@
 #nextBtn { right: 25px; }
 
 #prevBtn:hover, #nextBtn:hover {
-    background: rgba(0, 163, 54, 1) !important;
-    box-shadow: 0 0 20px rgba(0, 163, 54, 0.5);
+    background: rgba(212, 64, 26, 1) !important;
+    box-shadow: 0 0 20px rgba(212, 64, 26, 0.5);
 }
 
 #viewerImage {
@@ -102,5 +102,5 @@
 }
 
 .zoom-controls button:hover {
-    background: rgba(0, 163, 54, 0.8) !important;
+    background: rgba(212, 64, 26, 0.8) !important;
 }

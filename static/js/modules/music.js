@@ -89,8 +89,8 @@ setInterval(() => {
         const glow = beat * 0.4 + bass * 0.1;
 
         item.style.transform = `scale(${scale})`;
-        item.style.boxShadow = `0 ${8 + bass * 15}px ${20 + bass * 30}px rgba(0, 163, 54, ${0.1 + glow})`;
-        item.style.borderColor = `rgba(0, 200, 150, ${glow})`;
+        item.style.boxShadow = `0 ${8 + bass * 15}px ${20 + bass * 30}px rgba(255, 107, 43, ${0.1 + glow})`;
+        item.style.borderColor = `rgba(255, 140, 66, ${glow})`;
 
         if (beat) {
             setTimeout(() => {
@@ -153,9 +153,9 @@ function initWaves() {
 
         // Три волны
         const waves = [
-            { y: H * 0.55, amp: 20 + bass * 80, speed: 2 + bass * 5, color: '#00ffb4', width: 3 },
-            { y: H * 0.68, amp: 15 + mid * 60, speed: 2.5 + mid * 4, color: '#64c8ff', width: 2 },
-            { y: H * 0.80, amp: 10 + high * 45, speed: 3 + high * 3, color: '#dceeff', width: 1.5 }
+            { y: H * 0.55, amp: 20 + bass * 80, speed: 2 + bass * 5, color: '#ff6b2b', width: 3 },
+            { y: H * 0.68, amp: 15 + mid * 60, speed: 2.5 + mid * 4, color: '#ffb347', width: 2 },
+            { y: H * 0.80, amp: 10 + high * 45, speed: 3 + high * 3, color: '#ffd9a0', width: 1.5 }
         ];
 
         waves.forEach(w => {
