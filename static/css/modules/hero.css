@@ -16,7 +16,7 @@
     content: '';
     position: absolute;
     top: 0; left: 0; right: 0; bottom: 0;
-    background: linear-gradient(45deg, rgba(0, 163, 54, 0.1) 0%, rgba(0, 0, 0, 0.8) 100%);
+    background: linear-gradient(45deg, rgba(212, 64, 26, 0.15) 0%, rgba(0, 0, 0, 0.85) 100%);
     z-index: 1;
 }
 
@@ -38,14 +38,14 @@
     border-radius: 50%;
     object-fit: cover;
     border: 8px solid var(--primary-color);
-    box-shadow: 0 0 30px rgba(0,163,54,0.5), 0 0 60px rgba(0,163,54,0.3), 0 0 100px rgba(0,163,54,0.1);
+    box-shadow: 0 0 30px rgba(212,64,26,0.5), 0 0 60px rgba(212,64,26,0.3), 0 0 100px rgba(212,64,26,0.1);
     transition: all 0.5s ease;
     animation: pulse 4s infinite;
 }
 
 .profile-img:hover {
     transform: scale(1.05) rotate(5deg);
-    box-shadow: 0 0 40px rgba(0,163,54,0.7), 0 0 80px rgba(0,163,54,0.4), 0 0 120px rgba(0,163,54,0.2);
+    box-shadow: 0 0 40px rgba(212,64,26,0.7), 0 0 80px rgba(212,64,26,0.4), 0 0 120px rgba(212,64,26,0.2);
 }
 
 @keyframes pulse {
@@ -102,9 +102,9 @@
 .btn:hover::before { width: 300px; height: 300px; }
 
 .btn:hover {
-    background-color: #008a2d;
+    background-color: #a82e10;
     transform: translateY(-3px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.2), 0 0 20px rgba(0,163,54,0.5);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2), 0 0 20px rgba(212,64,26,0.5);
 }
 
 /* Неон */
