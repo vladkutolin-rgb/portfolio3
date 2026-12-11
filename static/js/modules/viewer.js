@@ -66,13 +66,8 @@ function initViewer() {
     document.getElementById('certificatesGrid')?.addEventListener('click', function(e) {
         const item = e.target.closest('.certificate-item');
         if (!item) return;
-        const img = item.querySelector('img');
-        if (!img) return;
-        vImg.src = img.getAttribute('data-full') || img.src;
-        vCap.textContent = img.alt || '';
-        viewer.style.display = 'block';
-        document.body.style.overflow = 'hidden';
-        resetZoom();
+        const items = Array.from(this.querySelectorAll('.certificate-item'));
+        openViewer(item, items.indexOf(item), '#certificatesGrid .certificate-item');
     });
 
     document.getElementById('closeViewer')?.addEventListener('click', closeViewer);
