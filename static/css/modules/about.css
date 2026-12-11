@@ -25,7 +25,7 @@
     box-shadow: 0 8px 32px rgba(0,0,0,0.1);
     text-align: center;
 }
-.about-stats:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,163,54,0.3); }
+.about-stats:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(212,64,26,0.3); }
 .about-stats h3 { color: var(--secondary-color); margin-bottom: 15px; font-size: 22px; }
 
 #skillsChart { width: 100%; max-width: 300px; height: auto; }
@@ -79,7 +79,7 @@
     80%{transform:translateY(3px)}
 }
 
-.counter-item:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,163,54,0.3); }
+.counter-item:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(212,64,26,0.3); }
 .counter-item i { font-size: 32px; color: var(--primary-color); margin-bottom: 10px; }
 .counter-item .counter { display: block; font-size: 32px; font-weight: 700; color: var(--primary-color); margin: 8px 0; }
 .counter-item p { color: var(--text-color); font-size: 15px; }
@@ -126,7 +126,7 @@
 
 .tech-item:hover {
     transform: translateY(-8px) scale(1.08) !important;
-    box-shadow: 0 20px 40px rgba(0,163,54,0.4) !important;
+    box-shadow: 0 20px 40px rgba(212,64,26,0.4) !important;
     animation-play-state: paused !important;
     border-color: transparent !important;
 }
@@ -137,7 +137,7 @@
 .percentage-bar { height: 6px; background-color: var(--gray-color); border-radius: 3px; overflow: hidden; margin-top: 5px; }
 .percentage-fill {
     height: 100%;
-    background: linear-gradient(90deg, var(--primary-color), #00d44c);
+    background: linear-gradient(90deg, var(--primary-color), #ff8c42);
     border-radius: 3px;
     width: 0;
     transition: width 1.5s ease-out;
