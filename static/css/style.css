@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════ */
-/* СБРОС И ПЕРЕМЕННЫЕ */
+/* СБРОС И ПЕРЕМЕННЫЕ — HUNGER GAMES FIRE */
 /* ═══════════════════════════════════════════ */
 * {
     margin: 0;
@@ -10,31 +10,35 @@
 }
 
 :root {
-    --primary-color: #00a336;
-    --secondary-color: #000;
-    --light-color: #f8f9fa;
-    --dark-color: #333;
-    --gray-color: #e9ecef;
-    --text-color: #333;
-    --text-light: #777;
-    --bg-color: #fff;
-    --card-bg: white;
-    --glass-bg: rgba(255, 255, 255, 0.1);
-    --glass-border: rgba(255, 255, 255, 0.2);
+    --primary-color: #d4401a;        /* огненно-оранжевый */
+    --primary-dark: #a82e10;         /* тёмный уголь */
+    --primary-light: #ff8c42;        /* золотое пламя */
+    --secondary-color: #1a1410;      /* обугленный чёрный */
+    --light-color: #faf6f0;          /* тёплый пепел */
+    --dark-color: #2b1f17;           /* тёмное дерево */
+    --gray-color: #e8ddd0;           /* пепельно-бежевый */
+    --text-color: #2b1f17;           /* тёмно-коричневый */
+    --text-light: #7a6a5c;           /* пепельный */
+    --bg-color: #faf6f0;             /* тёплый пепел */
+    --card-bg: #fff9f2;              /* кремовый */
+    --glass-bg: rgba(255, 140, 66, 0.08);
+    --glass-border: rgba(212, 64, 26, 0.15);
 }
 
 body.dark-theme {
-    --primary-color: #00d44c;
-    --secondary-color: #f0f0f0;
-    --light-color: #1a1a1a;
-    --dark-color: #ddd;
-    --gray-color: #2d2d2d;
-    --text-color: #f0f0f0;
-    --text-light: #aaa;
-    --bg-color: #121212;
-    --card-bg: #1e1e1e;
-    --glass-bg: rgba(30, 30, 30, 0.7);
-    --glass-border: rgba(255, 255, 255, 0.1);
+    --primary-color: #ff6b2b;        /* яркий огонь */
+    --primary-dark: #d4401a;
+    --primary-light: #ffb347;        /* золото искр */
+    --secondary-color: #f5e6d3;      /* пепельно-бежевый */
+    --light-color: #1a1410;
+    --dark-color: #f0e0cc;
+    --gray-color: #2b1f17;
+    --text-color: #f5e6d3;           /* пепельно-бежевый */
+    --text-light: #b8a894;           /* тусклое золото */
+    --bg-color: #0d0a08;             /* обугленный чёрный */
+    --card-bg: #1a1410;              /* тёмное дерево */
+    --glass-bg: rgba(255, 107, 43, 0.08);
+    --glass-border: rgba(255, 179, 71, 0.15);
 }
 
 body {
@@ -75,11 +79,12 @@ section {
     position: absolute;
     width: 70px;
     height: 4px;
-    background-color: var(--primary-color);
+    background: linear-gradient(90deg, #d4401a, #ffb347);
     bottom: -15px;
     left: 50%;
     transform: translateX(-50%);
     border-radius: 2px;
+    box-shadow: 0 0 15px rgba(255, 107, 43, 0.6);
 }
 
 .animate-on-scroll {
