@@ -47,7 +47,7 @@ function initParticles() {
             ctx.font = `${p.size}px 'Courier New', monospace`;
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
-            ctx.fillText(p.digit, x, p.y);
+            ctx.fillText(p.digit, p.x, p.y);
         });
         requestAnimationFrame(draw);
     }
